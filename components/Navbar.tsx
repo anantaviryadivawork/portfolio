@@ -85,8 +85,8 @@ export default function Navbar() {
             GitHub
           </a>
           <a
-            href="/resume.pdf"
-            download
+            href="/Ananta-Viryadiva-Resume.pdf"
+            download="Ananta-Viryadiva-Resume.pdf"
             className="bg-[#EDEDED] text-[#000000] px-4 py-2 rounded-lg font-label-mono text-caption font-bold hover:bg-white transition-all"
           >
             Resume
@@ -136,8 +136,8 @@ export default function Navbar() {
               GitHub
             </a>
             <a
-              href="/resume.pdf"
-              download
+              href="/Ananta-Viryadiva-Resume.pdf"
+              download="Ananta-Viryadiva-Resume.pdf"
               className="bg-[#EDEDED] text-[#000000] px-4 py-2 rounded-lg font-label-mono text-caption font-bold"
             >
               Resume

@@ -122,8 +122,67 @@ function AiBotVisual() {
   )
 }
 
+function OmnichannelVisual() {
+  return (
+    <div className="w-full h-full min-h-[280px] bg-surface-container-high rounded-xl technical-border flex flex-col overflow-hidden">
+      <div className="flex items-center gap-2 px-4 py-3 border-b border-outline-variant bg-surface-container shrink-0">
+        <div className="w-2.5 h-2.5 rounded-full bg-error/50" />
+        <div className="w-2.5 h-2.5 rounded-full bg-tertiary/50" />
+        <div className="w-2.5 h-2.5 rounded-full bg-primary/50" />
+        <span className="ml-2 font-label-mono text-[10px] text-outline">chatwoot/inbox.config.js</span>
+      </div>
+      <div className="p-5 font-label-mono text-[12px] space-y-1.5 text-on-surface-variant leading-relaxed flex-1">
+        <p>
+          <span className="text-primary">const</span>{' '}
+          <span className="text-secondary">inbox</span>{' '}
+          <span className="text-on-surface">=</span>{' '}
+          <span className="text-tertiary">createOmnichannel</span>
+          <span className="text-on-surface">(&#123;</span>
+        </p>
+        <p className="pl-5">
+          <span className="text-on-surface">channels</span>
+          <span className="text-outline">:</span>{' '}
+          <span className="text-on-surface">[</span>
+          <span className="text-tertiary">&apos;WhatsApp&apos;</span>
+          <span className="text-outline">, </span>
+          <span className="text-tertiary">&apos;Messenger&apos;</span>
+          <span className="text-outline">, </span>
+          <span className="text-tertiary">&apos;Instagram&apos;</span>
+          <span className="text-on-surface">],</span>
+        </p>
+        <p className="pl-5">
+          <span className="text-on-surface">platform</span>
+          <span className="text-outline">:</span>{' '}
+          <span className="text-tertiary">&apos;Chatwoot&apos;</span>
+          <span className="text-on-surface">,</span>
+        </p>
+        <p className="pl-5">
+          <span className="text-on-surface">hosting</span>
+          <span className="text-outline">:</span>{' '}
+          <span className="text-tertiary">&apos;self-hosted&apos;</span>
+          <span className="text-on-surface">,</span>
+        </p>
+        <p>
+          <span className="text-on-surface">&#125;);</span>
+        </p>
+        <p className="pt-2">
+          <span className="text-primary">await</span>{' '}
+          <span className="text-secondary">inbox</span>
+          <span className="text-on-surface">.</span>
+          <span className="text-tertiary">deploy</span>
+          <span className="text-on-surface">();</span>
+        </p>
+        <p className="pt-3 text-outline text-[11px]">{'// ✓ WhatsApp connected'}</p>
+        <p className="text-outline text-[11px]">{'// ✓ Messenger & Instagram live'}</p>
+        <p className="text-outline text-[11px]">{'// ✓ Migration complete'}</p>
+      </div>
+    </div>
+  )
+}
+
 function CodeVisual({ slot }: { slot?: VisualSlot }) {
   if (slot === 'ai-bot') return <AiBotVisual />
+  if (slot === 'omnichannel') return <OmnichannelVisual />
   return <WebAppVisual />
 }
 

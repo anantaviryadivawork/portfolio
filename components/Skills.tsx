@@ -119,6 +119,8 @@ const CATEGORIES: Category[] = [
       { name: 'Tool Calling',     type: 'material', matIcon: 'extension'               },
       { name: 'ERP Integration',  type: 'material', matIcon: 'integration_instructions' },
       { name: 'MySQL',            type: 'si',       Icon: SiMysql                      },
+      { name: 'Meta Platform API', type: 'si',      Icon: SiMeta                       },
+      { name: 'Webhook Config.',  type: 'material', matIcon: 'webhook'                 },
     ],
   },
   {
@@ -135,6 +137,7 @@ const CATEGORIES: Category[] = [
       { name: 'Git',         type: 'si',       Icon: SiGit                  },
       { name: 'n8n',         type: 'material', matIcon: 'account_tree'      },
       { name: 'VPS · Linux', type: 'si',       Icon: SiLinux                },
+      { name: 'Chatwoot',    type: 'material', matIcon: 'support_agent'     },
     ],
   },
 ]
